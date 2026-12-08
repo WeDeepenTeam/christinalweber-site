@@ -9,7 +9,7 @@
 
 const CIRCLE_API = "https://app.circle.so/api/admin/v2/events";
 const CIRCLE_TOPICS_API = "https://app.circle.so/api/admin/v2/topics";
-const CIRCLE_COMMUNITY_URL = "https://circle.wedeepen.com";
+const CIRCLE_COMMUNITY_URL = "https://network.wedeepen.com";
 const PER_PAGE = 100;
 // Cache for 60 seconds so repeat page loads don't hammer Circle
 const CACHE_TTL_SECONDS = 60;
@@ -32,7 +32,7 @@ interface CircleEvent {
 
 // Only events in this Circle space appear on the site.
 // This is the "Member's Calendar" space under the WeDeepen space group
-// (https://circle.wedeepen.com/c/member-s-calendar). The old
+// (https://network.wedeepen.com/c/member-s-calendar). The old
 // "events-calendar" space under "WeDeepen (old)" is no longer synced.
 const ALLOWED_SPACE_SLUG = "member-s-calendar";
 
@@ -256,7 +256,7 @@ Deno.serve(async (req) => {
 
     const body = {
       last_updated: new Date().toISOString(),
-      source: "circle.wedeepen.com",
+      source: "network.wedeepen.com",
       event_count: events.length,
       events,
     };
