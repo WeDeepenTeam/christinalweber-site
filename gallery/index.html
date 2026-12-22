@@ -37,21 +37,97 @@
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "ImageGallery",
-    "name": "Christina Weber Photo Gallery",
-    "description": "Professional photos of Christina Weber — love industry pioneer, keynote speaker, and experience designer — at events including Love Immersion, Beyond Biohacking Conference, Solar Punk Summit, and MediDating.",
-    "url": "https://christinalweber.com/gallery/",
-    "author": {
-      "@type": "Person",
-      "name": "Christina Weber",
-      "url": "https://christinalweber.com"
-    },
-    "about": {
-      "@type": "Person",
-      "name": "Christina Weber",
-      "jobTitle": "Founder & Love Industry Pioneer",
-      "worksFor": { "@type": "Organization", "name": "WeDeepen" }
-    }
+    "@graph": [
+      {
+        "@type": "ImageGallery",
+        "@id": "https://christinalweber.com/gallery/#webpage",
+        "url": "https://christinalweber.com/gallery/",
+        "name": "Christina Weber Photo Gallery",
+        "isPartOf": {
+          "@id": "https://christinalweber.com/#website"
+        },
+        "about": {
+          "@id": "https://christinalweber.com/#christina-weber"
+        },
+        "description": "Photos of Christina Weber, founder and CEO of WeDeepen, speaking, teaching and facilitating at Love Immersion, Beyond Biohacking Conference, Solar Punk Summit, and MediDating."
+      },
+      {
+        "@type": "Person",
+        "@id": "https://christinalweber.com/#christina-weber",
+        "name": "Christina Weber",
+        "url": "https://christinalweber.com/",
+        "jobTitle": "Founder & CEO, WeDeepen",
+        "description": "Christina Weber is the founder and CEO of WeDeepen, a relationship expert, keynote speaker, ICF-certified coach, and host of Mastering Love with Christina Weber.",
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://christinalweber.com/images/og-image.jpg",
+          "width": 1200,
+          "height": 1500
+        },
+        "worksFor": {
+          "@id": "https://wedeepen.com/#organization"
+        },
+        "homeLocation": {
+          "@type": "City",
+          "name": "Austin, Texas"
+        },
+        "alumniOf": [
+          {
+            "@type": "EducationalOrganization",
+            "name": "Towson University"
+          },
+          {
+            "@type": "EducationalOrganization",
+            "name": "Institute for Professional Excellence in Coaching (iPEC)"
+          }
+        ],
+        "hasCredential": {
+          "@type": "EducationalOccupationalCredential",
+          "credentialCategory": "certification",
+          "name": "ICF-certified coach",
+          "recognizedBy": {
+            "@type": "Organization",
+            "name": "International Coaching Federation"
+          }
+        },
+        "knowsAbout": [
+          "Relationships",
+          "Dating",
+          "Intimacy",
+          "Relationship coaching",
+          "Public speaking",
+          "Facilitation",
+          "Experience design",
+          "Four Pillars of a Conscious Relationship"
+        ],
+        "sameAs": [
+          "https://wedeepen.com/about/",
+          "https://www.linkedin.com/in/christinalweber/",
+          "https://www.instagram.com/christinaweber/",
+          "https://www.facebook.com/christinalweber/",
+          "https://medium.com/@christinaweber",
+          "https://www.eomega.org/people/christina-weber"
+        ]
+      },
+      {
+        "@type": "Organization",
+        "@id": "https://wedeepen.com/#organization",
+        "name": "WeDeepen",
+        "url": "https://wedeepen.com/",
+        "founder": {
+          "@id": "https://christinalweber.com/#christina-weber"
+        }
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://christinalweber.com/#website",
+        "url": "https://christinalweber.com/",
+        "name": "Christina Weber",
+        "publisher": {
+          "@id": "https://christinalweber.com/#christina-weber"
+        }
+      }
+    ]
   }
   </script>
 
@@ -1045,10 +1121,10 @@
     </figure>
 
     <figure class="gallery-item" data-category="bl" data-index="73">
-      <img src="/images/gallery/thumbs/christina-weber-biohacking-love-keynote.jpg"
-           data-full="/images/gallery/web/christina-weber-biohacking-love-keynote.jpg"
-           alt="Christina Weber on stage at Biohacking Love with speaker lineup backdrop"
-           loading="lazy" width="400" height="279">
+      <img src="/images/gallery/thumbs/christina-weber-biohacking-love-stage-portrait.jpg"
+           data-full="/images/gallery/web/christina-weber-biohacking-love-stage-portrait.jpg"
+           alt="Christina Weber in a pink corset and satin pants on stage at Biohacking Love"
+           loading="lazy" width="400" height="528">
       <figcaption class="gallery-item__overlay">
         <p>Biohacking Love Keynote</p>
         <span>Biohacking Love 2026</span>
